@@ -8,7 +8,7 @@ At West Valley College, I am advised by Professor Andres Calle and work with Pro
 
 - **[Can AI agents buy from online stores? Evidence from 500 US retailers](https://dhruvwalia.com/research/agent-checkout)**. Workshop paper, Who Does Your AI Agent Work For? A Workshop on Loyal Agents, AAAI-27, Montréal, February 2027.
 - **[MTD-2026: federal motion-to-dismiss rulings](https://dhruvwalia.com/research/mtd-2026)**. Dataset, Hugging Face. 600 rulings from 74 U.S. federal district courts, decided March 9 to November 30, 2026. [Dataset](https://huggingface.co/datasets/dhruvwalia/federal-motion-to-dismiss-rulings-2026)
-- **[Do AI assistants have stable brand preferences?](https://dhruvwalia.com/research/belief-stability)** Preregistered on OSF. To be submitted to TMLR, January 2027. [Preregistration](https://osf.io/sn23j/) · [Code](https://github.com/d-walia/belief-stability-study)
+- **[Do AI assistants have stable brand preferences?](https://dhruvwalia.com/research/belief-stability)** Preregistered on OSF. [Preregistration](https://osf.io/sn23j/) · [Code](https://github.com/d-walia/belief-stability-study)
 
 ## Research in Progress
 
